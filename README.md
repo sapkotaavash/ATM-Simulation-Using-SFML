@@ -46,7 +46,7 @@ Before running this project, make sure you have:
 
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/abishekparajuli-np/C-Project.git
+   git clone https://github.com/sapkotaavash/ATM-Simulation-Using-SFML.git
    ```
 
 2. **Open the solution**
